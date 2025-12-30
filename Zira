@@ -1,0 +1,826 @@
+/zira-chaykhana
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Чайхана Зира | Восточная кухня</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ==== ШАПКА ==== -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Чайхана <span>ЗИРА</span></h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#menu">Меню</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                    <li><a href="#order" class="btn-order">Заказать</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==== ГЛАВНЫЙ ЭКРАН ==== -->
+    <section id="home" class="hero">
+        <div class="hero__overlay"></div>
+        <div class="container hero__content">
+            <h2>Аутентичная<br>Восточная кухня</h2>
+            <p>Погрузитесь в мир ароматов и вкусов Востока в роскошной обстановке «Чайханы Зира»</p>
+            <a href="#menu" class="btn">Посмотреть меню</a>
+        </div>
+    </section>
+
+    <!-- ==== МЕНЮ ==== -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Наше меню</h2>
+            
+            <div class="menu-tabs">
+                <button class="tab active" data-tab="plov">Пловы</button>
+                <button class="tab" data-tab="kebab">Кебабы</button>
+                <button class="tab" data-tab="soups">Супы</button>
+                <button class="tab" data-tab="desserts">Десерты</button>
+                <button class="tab" data-tab="drinks">Напитки</button>
+            </div>
+
+            <div class="menu-items">
+
+                <!-- ПЛОВЫ -->
+                <div class="tab-content active" data-tab="plov">
+                    <div class="dish">
+                        <img src="https://via.placeholder.com/300x200/8B4513/FFFFFF?text=Узбекский+плов" alt="Узбекский плов">
+                        <h3>Узбекский плов</h3>
+                        <p>Ароматный рис, баранина, морковь, специи</p>
+                        <div class="price">650 ₽</div>
+                        <button class="add-to-cart"><i class="fas fa-shopping-cart"></i> В корзину</button>
+                    </div>
+
+                    <div class="dish">
+                        <img src="https://via.placeholder.com/300x200/8B4513/FFFFFF?text=Плов+с+курагой" alt="Плов с курагой">
+                        <h3>Плов с курагой</h3>
+                        <p>Рис, курица, курага, кардамон</p>
+                        <div class="price">580 ₽</div>
+                        <button class="add-to-cart"><i class="fas fa-shopping-cart"></i> В корзину</button>
+                    </div>
+                </div>
+
+                <!-- КЕБАБЫ -->
+                <div class="tab-content" data-tab="kebab">
+                    <div class="dish">
+                        <img src="https://via.placeholder.com/300x200/8B4513/FFFFFF?text=Шашлык+из+баранины" alt="Шашлык">
+                        <h3>Шашлык из баранины</h3>
+                        <p>Свежая баранина, маринованная в гранатовом соке</p>
+                        <div class="price">720 ₽</div>
+                        <button class="add-to-cart"><i class="fas fa-shopping-cart"></i> В корзину</button>
+                    </div>
+                </div>
+
+                <!-- СУПЫ -->
+                <div class="tab-content" data-tab="soups">
+                    <div class="dish">
+                        <img src="https://via.placeholder.com/300x200/8B4513/FFFFFF?text=Шурпа" alt="Шурпа">
+                        <h3>Шурпа</h3>
+                        <p>Насыщенный мясной суп с овощами и специями</p>
+                        <div class="price">450 ₽</div>
+                        <button class="add-to-cart"><i class="fas fa-shopping-cart"></i> В корзину</button>
+                    </div>
+                </div>
+
+                <!-- ДЕСЕРТЫ -->
+                <div class="tab-content" data-tab="desserts">
+                    <div class="dish">
+                        <img src="https://via.placeholder.com/300x200/8B4513/FFFFFF?text=Халва" alt="Халва">
+                        <h3>Персидская халва</h3>
+                        <p>Арахисовая халва с медом и орехами</p>
+                        <div class="price">250 ₽</div>
+                        <button class="add-to-cart"><i class="fas fa-shopping-cart"></i> В корзину</button>
+                    </div>
+                </div>
+
+                <!-- НАПИТКИ -->
+                <div class="tab-content" data-tab="drinks">
+                    <div class="dish">
+                        <img src="https://via.placeholder.com/300x200/8B4513/FFFFFF?text=Чай+Кук-Чай" alt="Кук-чай">
+                        <h3>Кук‑чай</h3>
+                        <p>Традиционный узбекский травяной чай</p>
+                        <div class="price">150 ₽</div>
+                        <button class="add-to-cart"><i class="fas fa-shopping-cart"></i> В корзину</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==== О НАС ==== -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">История «Чайханы Зира»</h2>
+            <div class="about__text">
+                <p>«Чайхана Зира» — это оазис восточного уюта в самом сердце города. Мы сочетаем многовековые традиции узбекской, таджикской и персидской кухни с современным дизайном и безупречным сервисом. Каждая тарелка готовится из свежих продуктов по авторским рецептам наших поваров.</p>
+                <p>Наш интерьер выполнен в стиле **люкс‑ориентал**: натуральное дерево, бархатные диваны, золотые акценты и ручная резьба. Вы почувствуете себя в настоящей восточной чайхане!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==== ЗАКАЗ ОНЛАЙН ==== -->
+    <section id="order" class="order">
+        <div class="container">
+            <h2 class="section-title">Закажите онлайн!</h2>
+            <form id="orderForm" class="order-form">
+                <div class="form-group">
+                    <label>Ваше имя *</label>
+                    <input type="text" required placeholder="Введите имя">
+                </div>
+                <div class="form-group">
+                    <label>Телефон *</label>
+                    <input type="tel" required placeholder="+7 (___) ___-__-__">
+                </div>
+                <div class="form-group">
+                    <label>Адрес доставки</label>
+                    <textarea placeholder="Укажите точный адрес"></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Комментарий</label>
+                    <textarea placeholder="Пожелания к заказу"></textarea>
+                </div>
+                <button type="submit" class="btn">Отправить заказ</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ==== КОНТАКТЫ ==== -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Наши контакты</h2>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <h3>Телефон</h3>
+                    <a href="tel:+79999999999">8 999 999 99 99</a>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>WhatsApp</h3>
+                    <a href="https://wa.me/79999999999?text=Хочу%20заказать%20в%20Чайхане%20Зира!" target="_blank">temur</a>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fab fa-telegram"></i>
+                    <h3>Telegram</h3>
+                    <a href="tg://resolve?domain=temur" target="_blank">@temur</a>
+                </div>
+            </div>
+
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2245.5!2d37.617!3d55.755!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0:0x0!2zNTXCsDUyLjUnIFPDQoMzcsDM3LjYxN6kg!5e0!3m2!1sru!2sru!4v1690000000000!5m2!1sru!2sru" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==== ФУТЕР ==== -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2023 Чайхана «Зира». Все права защищены.</p>
+            <div class="social">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-vk"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- МОДАЛЬНОЕ ОКНО КОРЗИНЫ -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Ваша корзина</h2>
+            <ul id="cartItems"></ul>
+            <div class="total">Итого: <span id="totalSum">0</span> ₽</div>
+            <button id="checkoutBtn" class="btn">Оформить заказ</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>index.html
+/* ===== ОСНОВНЫЕ СТИЛИ ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #0c0c0c;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ===== ШАПКА ===== */
+.header {
+    background: linear-gradient(135deg, #2c1a1d, #1a0a0f);
+    padding: 20px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #d4af37;
+    box-shadow: 0 4px 20px rgba(212, 175, 55, 0.3);
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: #d4af37;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #fff;
+}
+
+.nav ul {
+    display: flex;
+    list-style: none;
+}
+
+.nav ul li {
+    margin-left: 30px;
+}
+
+.nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.nav a:hover {
+    color: #d4af37;
+}
+
+.nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: #d4af37;
+    transition: width 0.3s;
+}
+
+.nav a:hover::after {
+    width: 100%;
+}
+
+.btn-order {
+    background: #d4af37 !important;
+    color: #1a0a0f !important;
+    padding: 8px 20px;
+    border-radius: 25px;
+    font-weight: 600;
+}
+
+/* ===== ГЛАВНЫЙ ЭКРАН ===== */
+.hero {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1920') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin-top: 80px;
+}
+
+.hero__overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(26, 10, 15, 0.75);
+}
+
+.hero__content {
+    position: relative;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    animation: fadeInUp 1.5s ease-out;
+}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 4.5rem;
+    margin-bottom: 20px;
+    color: #d4af37;
+    text-shadow: 0 0 10px rgba(212,175,55,0.5);
+}
+
+.hero p {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    background: #d4af37;
+    color: #1a0a0f;
+    padding: 14px 40px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(212,175,55,0.4);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(212,175,55,0.6);
+}
+
+/* ===== СЕКЦИЯ МЕНЮ ===== */
+.menu {
+    padding: 100px 0;
+    background: #111;
+}
+
+.section-title {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    margin-bottom: 60px;
+    color: #d4af37;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    width: 80px;
+    height: 3px;
+    background: #d4af37;
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.menu-tabs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.tab {
+    background: transparent;
+    border: 2px solid #d4af37;
+    color: #d4af37;
+    padding: 12px 30px;
+    margin: 5px;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.tab.active, .tab:hover {
+    background: #d4af37;
+    color: #111;
+}
+
+.menu-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.dish {
+    background: #1a1a1a;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    border: 1px solid #333;
+}
+
+.dish:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(212,175,55,0.3);
+}
+
+.dish img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.dish h3 {
+    padding: 15px 20px 5px;
+    font-family: 'Playfair Display', serif;
+    color: #d4af37;
+    font-size: 1.4rem;
+}
+
+.dish p {
+    padding: 0 20px 15px;
+    font-size: 0.95rem;
+    color: #ccc;
+}
+
+.price {
+    padding: 0 20px 15px;
+    font-size: 1.3rem;
+    color: #d4af37;
+    font-weight: 600;
+}
+
+.add-to-cart {
+    width: 100%;
+    background: #d4af37;
+    color: #111;
+    border: none;
+    padding: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.add-to-cart:hover {
+    background: #c19d2a;
+}
+
+/* ===== О НАС ===== */
+.about {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #1a0a0f, #2c1a1d);
+    color: #eee;
+}
+
+.about__text {
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.8;
+    font-size: 1.1rem;
+}
+
+/* ===== ЗАКАЗ ОНЛАЙН ===== */
+.order {
+    padding: 100px 0;
+    background: #111;
+}
+
+.order-form {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #1a1a1a;
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid #333;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #d4af37;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #444;
+    border-radius: 8px;
+    background: #222;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+}
+
+.form-group textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/* ===== КОНТАКТЫ ===== */
+.contact {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #2c1a1d, #1a0a0f);
+}
+
+.contact-info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+.contact-item {
+    text-align: center;
+    padding: 30px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 12px;
+    width: 250px;
+    transition: transform 0.3s;
+}
+
+.contact-item:hover {
+    transform: translateY(-10px);
+    background: rgba(212,175,55,0.1);
+}
+
+.contact-item i {
+    font-size: 3rem;
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+.contact-item h3 {
+    margin-bottom: 10px;
+    color: #d4af37;
+}
+
+.contact-item a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+.map {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* ===== ФУТЕР ===== */
+.footer {
+    background: #0a0a0a;
+    padding: 30px 0;
+    text-align: center;
+    border-top: 2px solid #d4af37;
+}
+
+.social a {
+    color: #d4af37;
+    font-size: 1.8rem;
+    margin: 0 15px;
+    transition: transform 0.3s;
+}
+
+.social a:hover {
+    transform: scale(1.2);
+}
+
+/* ===== МОДАЛЬНОЕ ОКНО ===== */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8);
+}
+
+.modal-content {
+    background: #1a1a1a;
+    margin: 5% auto;
+    padding: 30px;
+    border: 2px solid #d4af37;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 15px;
+    position: relative;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 35px;
+    font-weight: bold;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: #d4af37;
+}
+
+#cartItems {
+    list-style: none;
+    margin: 20px 0;
+}
+
+#cartItems li {
+    padding: 10px 0;
+    border-bottom: 1px solid #333;
+    display: flex;
+    justify-content: space-between;
+}
+
+.total {
+    font-size: 1.4rem;
+    margin: 20px 0;
+    color: #d4af37;
+    font-weight: 600;
+}
+
+/* ===== АНИМАЦИИ ===== */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Анимация при скролле */
+.dish, .contact-item, .tab {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 0.8s forwards;
+}
+
+.dish:nth-child(2) { animation-delay: 0.2s; }
+.dish:nth-child(3) { animation-delay: 0.4s; }
+.contact-item { animation-delay: 0.3s; }
+
+/* ===== АДАПТИВНОСТЬ ===== */
+@media (max-width: 768px) {
+    .hero h2 { font-size: 3rem; }
+    .nav ul { display: none; }
+    .menu-tabs { flex-direction: column; align-items: center; }
+    .tab { width: 80%; text-align: center; }
+}style.css
+document.addEventListener('DOMContentLoaded', () => {
+
+    // ===== ПЕРЕКЛЮЧЕНИЕ ТАБОВ МЕНЮ =====
+    const tabs = document.querySelectorAll('.tab');
+    tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+            // Удалить активный класс у всех табов и контента
+            document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+            
+            // Добавить активный класс текущему табу и контенту
+            tab.classList.add('active');
+            const tabId = tab.getAttribute('data-tab');
+            document.querySelector(`.tab-content[data-tab="${tabId}"]`).classList.add('active');
+        });
+    });
+
+    // ===== КОРЗИНА =====
+    const cartModal = document.getElementById('cartModal');
+    const cartItems = document.getElementById('cartItems');
+    const totalSum = document.getElementById('totalSum');
+    const closeModal = document.querySelector('.close');
+    let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+    // Обновление корзины
+    function updateCart() {
+        cartItems.innerHTML = '';
+        let total = 0;
+        
+        cart.forEach((item, index) => {
+            total += item.price;
+            const li = document.createElement('li');
+            li.innerHTML = `
+                <span>${item.name}</span>
+                <span>${item.price} ₽ 
+                    <i class="fas fa-trash remove-item" data-index="${index}"></i>
+                </span>
+            `;
+            cartItems.appendChild(li);
+        });
+
+        totalSum.textContent = total;
+        localStorage.setItem('cart', JSON.stringify(cart));
+    }
+
+    // Добавить в корзину
+    document.querySelectorAll('.add-to-cart').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            const dish = e.target.closest('.dish');
+            const name = dish.querySelector('h3').textContent;
+            const price = parseInt(dish.querySelector('.price').textContent);
+
+            cart.push({ name, price });
+            updateCart();
+            
+            // Анимация уведомления
+            btn.innerHTML = '<i class="fas fa-check"></i> Добавлено!';
+            setTimeout(() => {
+                btn.innerHTML = '<i class="fas fa-shopping-cart"></i> В корзину';
+            }, 1500);
+        });
+    });
+
+    // Удалить из корзины
+    cartItems.addEventListener('click', (e) => {
+        if (e.target.classList.contains('remove-item')) {
+            const index = e.target.getAttribute('data-index');
+            cart.splice(index, 1);
+            updateCart();
+        }
+    });
+
+    // Открыть корзину
+    document.querySelectorAll('.btn-order').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            e.preventDefault();
+            cartModal.style.display = 'block';
+            updateCart();
+        });
+    });
+
+    // Закрыть корзину
+    closeModal.addEventListener('click', () => {
+        cartModal.style.display = 'none';
+    });
+
+    window.addEventListener('click', (e) => {
+        if (e.target == cartModal) cartModal.style.display = 'none';
+    });
+
+    // ===== ОТПРАВКА ЗАКАЗА =====
+    const orderForm = document.getElementById('orderForm');
+    orderForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        
+        // Данные формы
+        const formData = new FormData(orderForm);
+        const data = Object.fromEntries(formData.entries());
+        
+        // Добавляем корзину в заказ
+        data.cart = cart;
+        
+        // Отправка (в реальном проекте используйте fetch или EmailJS)
+        alert(`✅ Ваш заказ принят!\n\nИмя: ${data.name}\nТелефон: ${data.phone}\n\nС вами свяжутся в ближайшее время!`);
+        
+        // Очистка корзины
+        cart = [];
+        updateCart();
+        cartModal.style.display = 'none';
+        orderForm.reset();
+    });
+
+    // ===== АНИМАЦИЯ ПРИ СКРОЛЛЕ (простая) =====
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting) {
+                entry.target.style.opacity = 1;
+                entry.target.style.transform = 'translateY(0)';
+            }
+        });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.dish, .contact-item').forEach(el => {
+        el.style.opacity = 0;
+        el.style.transform = 'translateY(30px)';
+        observer.observe(el);
+    });
+
+});script.js
